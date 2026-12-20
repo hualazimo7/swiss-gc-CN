@@ -295,7 +295,7 @@ py -3 source/tools/gen_font.py --from-source --gb2312-full --big5-common \
 - 文件缺失或解析失败会立刻回退内置背景，不会黑屏
 - 每次切换会先 `TPL_CloseTPLFile()` 释放上一张贴图（libogc2 里只有它会 `free` 纹理数据），反复切换不漏内存
 
-配套的背景图制作工具见同作者的 [swiss-gc-Imager](https://github.com/hualazimo7/swiss-gc-Imager)（`SwissBackdrop.exe`），生成的文件改名成 `backdrop1.tpl` / `backdrop2.tpl` 即可。截图：[`docs/screenshots/07-backdrop.png`](docs/screenshots/07-backdrop.png)。
+配套的背景图制作工具**已内置在本仓库**：[`tools/SwissBackdrop/`](tools/SwissBackdrop/)，直接下载 [`dist/SwissBackdrop.exe`](tools/SwissBackdrop/dist/SwissBackdrop.exe)（免装 Python，双击即用）。工具默认按图片列表顺序逐张编码，生成 `swiss/backdrop1.tpl` ~ `backdrop9.tpl`，无需手动改名；预览界面已适配 0.7 主界面（含三框署名）。独立仓库 [swiss-gc-Imager](https://github.com/hualazimo7/swiss-gc-Imager) 仍保留，但本仓库内置副本为针对 0.7 适配的最新版。截图：[`docs/screenshots/07-backdrop.png`](docs/screenshots/07-backdrop.png)。
 
 ## 实机验证状态
 
@@ -334,6 +334,8 @@ source/      translations/*.tsv、fonts/unifont.hex、tools/、build-config/
 tools/       build_apploader.py / build_gcloader_iso.py / build_boot_variants.py /
              upload_file.py / wiiload.py / swiss_client.py /
              rename_games_cn.py / publish_release.py
+tools/SwissBackdrop/  内置的背景图制作工具（源码 + SwissBackdrop.exe + 文档），
+             详见其目录内 README.md；预览界面已适配 0.7 主界面
 tools/iso/   上游 eltorito-*.hdr（生成可引导 ISO 用）
 tools/boot/  各启动方式的引导资产与来源说明
 docs/        IGR 原理、各启动方式说明、汉化实现、游戏名中文化、译名表、
@@ -367,4 +369,4 @@ docs/        IGR 原理、各启动方式说明、汉化实现、游戏名中文
 - **本项目原创贡献**（翻译表、构建/校验工具、文档、离线包中文材料、截图）：《非商业使用许可 v1.0》，**禁止商用**
 - **上游 Swiss**：[emukidid/swiss-gc](https://github.com/emukidid/swiss-gc)，GPL-2.0，全文见 [`LICENSE-GPL-2.0.txt`](LICENSE-GPL-2.0.txt)，版本信息见 [`UPSTREAM.txt`](UPSTREAM.txt)。`firmware/*.dol` 与 `igr/apploader.img` 为该许可下的衍生作品，可依 GPL-2.0 使用（含商业使用）
 - **字体**：[GNU Unifont](https://unifoundry.com/unifont/)，GPL-2.0+ 及字体例外
-- 配套 PC 工具：[swiss-gc-Imager](https://github.com/hualazimo7/swiss-gc-Imager)（背景图）、[swiss-gc-ftp](https://github.com/hualazimo7/swiss-gc-ftp)（文件传输）
+- 配套 PC 工具：背景图工具 SwissBackdrop 已内置于本仓库 [`tools/SwissBackdrop/`](tools/SwissBackdrop/)（独立仓库 [swiss-gc-Imager](https://github.com/hualazimo7/swiss-gc-Imager) 仍保留）；[swiss-gc-ftp](https://github.com/hualazimo7/swiss-gc-ftp)（文件传输）为独立仓库

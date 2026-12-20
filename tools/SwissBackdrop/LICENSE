@@ -1,0 +1,141 @@
+# 许可协议 / LICENSE
+
+> **⚠️ 禁止商业使用 · NON-COMMERCIAL USE ONLY**
+> 本仓库中由本项目原创或新增的内容，仅授权用于**非商业目的**。
+> 任何商业使用均须事先取得著作权人的书面许可。
+> 详见下文第 2 节；授权边界与常见问答见 [NOTICE.md](NOTICE.md)。
+
+- **许可版本**：非商业使用许可 v1.0（2026-11-09 生效）
+- **正文语言**：中文为准；第 6 节英文摘要仅供参考，中英不一致时以中文为准
+- **著作权人**：本仓库所有者及本项目贡献者
+- **仓库**：https://github.com/hualazimo7/swiss-gc-Imager
+
+---
+
+## 1. 授权分层（重要）
+
+本仓库同时包含两类受著作权保护的材料，适用不同许可：
+
+| 类别 | 覆盖范围 | 适用许可 |
+|---|---|---|
+| **A. 上游 / 第三方材料** | 无直接复制的上游 Swiss 源码；仅依其公开 HTTP 接口约定通信 | 不适用；上游 Swiss 本身按 GPL-2.0（见 `LICENSE-GPL-2.0.txt`） |
+| **B. 本项目原创贡献** | 本仓库全部内容：`src/` 下全部源码、`dist/SwissBackdrop.exe`、`src/assets/` 图标、`examples/`、`docs/`、打包脚本与说明文件 | 本文件第 2 节《非商业使用许可》 |
+
+本工具是为与 Swiss 通信而**独立编写**的 PC 端程序：未复制上游 Swiss 的 GPL 源码，
+仅使用其公开的 HTTP 接口约定，因此**整个仓库（含 `dist/` 下的 EXE）适用第 2 节的非商业使用许可**。
+上游 Swiss 本身仍按 GPL-2.0 授权，详见 `LICENSE-GPL-2.0.txt` 与上游仓库。
+
+## 2. 非商业使用许可（适用于 B 类内容）
+
+### 2.1 授权范围
+
+著作权人在此授予任何获得 B 类材料副本的人一项**免费、全球性、不可再授权、可撤销**的许可：
+在严格遵守本许可全部条件的前提下，以非商业目的使用、复制、修改、编译、展示、分发 B 类材料，
+以及将其用于个人项目或非营利社区项目。
+
+本许可**不授予**任何商业使用权。任何商业使用都必须另行取得著作权人**事先、明确、书面**的许可。
+
+### 2.2 「非商业」的含义
+
+「非商业」与 [Creative Commons Attribution-NonCommercial 4.0 International](https://creativecommons.org/licenses/by-nc/4.0/legalcode)
+第 1(b) 节对 NonCommercial 的定义一致，即：**并非主要旨在、亦非指向商业优势或金钱报酬**
+（not primarily intended for or directed towards commercial advantage or monetary compensation）。
+判断时以使用行为的目的与主要指向为准，而非使用者的身份；非营利组织、个人、企业内部的
+非经营性学习/研究用途，若符合上述定义，仍属非商业使用。
+
+### 2.3 明确禁止的商业使用（包括但不限于）
+
+未经书面许可，禁止以下行为：
+
+1. 出售、出租、拍卖、以订阅或付费下载方式提供 B 类材料或其副本、打包集合、镜像站点；
+2. 将 B 类材料预装、烧录、复制到**用于销售或随商品交付**的硬件设备、SD 卡、U 盘、硬盘、
+   光盘或其他存储介质中，或作为付费商品/付费服务的一部分交付给他人；
+3. 以 B 类材料为卖点或主要工具，提供收费的代刷、代装、代配置、代下载、技术支持、
+   系统整合、维修改装等经营性服务；
+4. 在含广告分成、付费会员、付费下载、流量变现、打赏激励或其他营利机制的网站、网盘、
+   社群、应用、视频/直播渠道中分发 B 类材料以直接或间接获利；
+5. 将 B 类材料用于商业产品开发、交付给客户的项目、企业内部经营性生产或对外提供的
+   商业服务；
+6. 删除、遮盖、篡改本许可、版权声明或来源信息后，将 B 类材料用于上述任一用途，
+   或以任何方式暗示获得了著作权人的商业授权、背书或关联。
+
+### 2.4 明确允许、无需另行申请的使用
+
+- 个人自用、备份、学习、研究、教学与演示；
+- 在无商业目的的前提下，把本仓库或其副本分享给他人、上传到网盘、论坛、开源社区镜像；
+- 修改源码、翻译、打包、制作教程，供自己或非营利社区使用；
+- 非营利的爱好者活动、公益项目、公开课程、技术文章中的引用与截图（请注明出处）；
+- 依 GPL-2.0 使用 A 类材料（该部分不受本节限制）。
+
+### 2.5 署名与声明保留
+
+在任何复制或分发中，必须保留：本 `LICENSE` 文件、`NOTICE.md`、原有版权声明与来源说明；
+对修改过的材料应明确标注已修改，并不得暗示原作者为修改背书。
+
+### 2.6 商业授权
+
+如需任何商业使用，请在本仓库的 Issues / Discussions 中提出，说明用途、范围、分发方式与期限，
+取得著作权人**书面**同意后方可进行。未获书面同意即视为未获授权。
+
+### 2.7 终止
+
+违反本许可任一条款，依本许可获得的权利**自动终止**。终止不影响终止前已合法完成的
+非商业使用，也不影响 A 类材料依 GPL-2.0 已授予的权利。
+
+### 2.8 无担保与责任限制
+
+B 类材料按「现状」提供，不提供任何明示或默示担保，包括但不限于适销性、特定用途适用性
+与不侵权担保。著作权人不对因使用或无法使用材料产生的任何直接或间接损失承担责任。
+在 GameCube 等实机上刷写、改名、覆盖文件前请自行备份。
+
+### 2.9 可分割性与其他
+
+若本许可某一条款被认定为无效或不可执行，其余条款继续有效；无效部分以法律允许范围内
+最接近原意的方式解释。本许可不构成对任何商标、商号、项目名称或品牌标识的授权。
+
+## 3. 上游 GPL-2.0 材料
+
+本仓库当前版本的代码**不**以 GPL-2.0 作为主许可。`LICENSE-GPL-2.0.txt` 保留
+GNU GPL-2.0 完整原文，仅用于说明上游 Swiss 的授权，以及本仓库早期版本发布时采用的许可。
+任何人在使用本工具时，仍需自行确保其对上游材料的分别使用符合 GPL-2.0。
+
+`LICENSE-GPL-2.0.txt` 为 GNU General Public License Version 2 的**完整原文**，未作任何修改。
+依 GPL-2.0 第 6 条，本项目不对依该许可获得的权利施加任何进一步限制。
+
+## 4. 第三方组件
+
+- **上游 Swiss**（emukidid/swiss-gc）：GPL-2.0；本工具仅通过其 httpd 接口通信，未复制其源码
+- **devkitPro `gxtexconv`**：仅作为 TPL 编码结果的逐字节比对参照，未复制其代码或随本仓库分发
+- **Pillow**：图标/预览图生成的开发期依赖，按其许可
+- **PyInstaller**：打包工具，按其许可；EXE 内含其 bootloader
+
+各第三方组件按其各自许可授权，本许可不替代也不修改其许可。
+
+## 5. 历史版本
+
+v1.1 及更早的公开提交与 Release 附件在发布时以 GPL-2.0 提供；已合法取得该等副本者
+依 GPL-2.0 获得的权利不可撤销。本次变更适用于当前仓库内容及此后发布的版本。
+若需商业使用当前版本的工具或 EXE，仍须依 `LICENSE` 第 2.6 节取得书面许可。
+
+GPL-2.0 对已合法取得副本者所授予的权利不可撤销。本次许可变更**不追溯**已按 GPL-2.0
+分发的副本；该等副本的接收人仍可依 GPL-2.0 行使其权利。若需商业使用当前版本的原创内容，
+仍须依第 2.6 节取得书面许可。
+
+## 6. English Summary (non-binding)
+
+The original contributions in this repository are licensed for **non-commercial use only**.
+Commercial use — including selling, renting, bundling with products offered for sale,
+pre-installing on storage media or hardware sold to others, paid installation or
+configuration services, and advertising- or payment-supported distribution — requires
+prior written permission from the copyright holder. Non-commercial copying, modification
+and sharing are permitted provided all copyright and license notices are retained.
+"NonCommercial" has the meaning given in CC BY-NC 4.0, Section 1(b): not primarily
+intended for or directed towards commercial advantage or monetary compensation.
+
+This repository contains no copied upstream GPL source code, so the non-commercial
+terms apply to the whole repository including the Windows executable. Upstream Swiss
+itself remains licensed under GNU GPL-2.0 (see LICENSE-GPL-2.0.txt).
+
+THIS MATERIAL IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND.
+In case of conflict between this English summary and the Chinese text above,
+the Chinese text prevails.

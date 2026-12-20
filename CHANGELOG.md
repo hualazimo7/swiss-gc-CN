@@ -1,5 +1,12 @@
 # 更新记录
 
+## 2026-12-20 — 背景图工具 SwissBackdrop 并入主库（纯文档/工具，未发新版本）
+
+- 将同作者的 [swiss-gc-Imager](https://github.com/hualazimo7/swiss-gc-Imager) 工具以子目录形式并入 [`tools/SwissBackdrop/`](tools/SwissBackdrop/)，含源码、`dist/SwissBackdrop.exe`、文档、示例 TPL 与许可文件；原独立仓库保留不动
+- 并入的是针对 0.7 适配的版本：预览界面标题改为 `Swiss v0.7 r2174`，左侧信息卡补上第三个署名框 `@花剌子模7`，与 0.7 主界面布局一致（仅改预览示意，不影响 TPL 编解码）
+- 工具自带 `SHA256SUMS.txt`（EXE `501f1774…`、示例 TPL `5f349ddb…`）校验 2/2 通过；固件与 IGR 未改动，主库 `SHA256SUMS.txt` 19/19 保持不变
+- 按不可变发布规则，本次只更新 `main` 文档/工具目录，**不新建 tag、不发 Release**；已发布的 `v0.7-zh-r1` 附件与说明冻结不动
+
 ## 2026-12-20 — 同步上游 0.7（发布为 `v0.7-zh-r1`）
 
 - 上游从 master `62a8b9a2`（revision 2154）推进到 **v0.7.0 / commit `92e63a8f`**（2026-11-19，revision 2174）；以 0.7 源码为新基线，把 r10 的全部汉化三方合并过来
