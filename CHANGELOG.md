@@ -1,5 +1,13 @@
 # 更新记录
 
+## 2026-12-20 — 补充冷启动「反复加载 DOL」排查文档（修订 `v0.7-zh-r2` 附件，固件未变）
+
+- 新增 [`docs/启动循环排查.md`](docs/启动循环排查.md)：记录断电冷启动卡在「正在加载 DOL」进度条循环的根因、排查与修复步骤
+- 根因：`load_auto_dol()` 靠 DOL 尾部 commit trailer 与固件 `GIT_COMMIT`（`92e63a8f`）比对来防止启动自己；旧卡上残留的汉化仓库提交短号 `9b8edcf` 不匹配，Swiss 把自己当第三方 DOL 反复加载。wiiload 推送因设置了 `WIILOAD` 环境变量会跳过该扫描，故只有冷启动复现
+- 核对结论：**发布包固件不受影响**——包内 5 个 DOL 与 6 个 ISO 内嵌 DOL 均无 trailer，发布包根目录没有 DOL，按教程命名 `IPL.dol` 或用 `gcloader/boot.iso` 都不会触发自动加载；固件 SHA-256 仍为 `cdbfc51b7573c1b7`
+- 按仓库所有者要求，本次**不新建 tag、不发 r3**，直接在 `v0.7-zh-r2` 上做纯文档修订并重新打包同名附件；`v0.7-zh-r2` 的 tag 仍指向 `d83036e`，固件/IGR/ISO 及 `SHA256SUMS.txt` 全部未变
+- 实机已验证：修复卡上 5 个启动 DOL 的 trailer 后冷启动正常进入 Swiss，`/state`、`global.ini`（`BackdropIndex=7`、`Autoload` 空）、`apploader.img` 与交付包一致性均通过
+
 ## 2026-12-20 — 背景图工具 SwissBackdrop 并入主库（纯文档/工具，未发新版本）
 
 - 将同作者的 [swiss-gc-Imager](https://github.com/hualazimo7/swiss-gc-Imager) 工具以子目录形式并入 [`tools/SwissBackdrop/`](tools/SwissBackdrop/)，含源码、`dist/SwissBackdrop.exe`、文档、示例 TPL 与许可文件；原独立仓库保留不动

@@ -34,7 +34,7 @@
 | `Licenses/` | 上游第三方依赖的许可文本 |
 | `source/` | 复现汉化所需的翻译表、字模源文件与构建/校验脚本 |
 | `tools/` | 构建校验、ISO 生成、各启动方式打包、上传、wiiload、改名工具 |
-| `docs/` | IGR 原理、各启动方式说明、汉化实现、游戏名中文化的技术记录 |
+| `docs/` | IGR 原理、各启动方式说明、汉化实现、游戏名中文化、启动循环排查的技术记录 |
 
 ## 版本历史与下载（不可变发布）
 
@@ -110,7 +110,7 @@ GCLoader 把 SD 卡上的镜像当一张真实光盘挂给主机，走的是原�
 | 记忆卡 | `MemoryCard/boot.gci` / `xeno.gci` | 用 GCMM 等工具写入 GC 记忆卡 |
 
 各文件的细节、刷写风险与真机验证状态见
-[`docs/启动方式文件说明.md`](docs/启动方式文件说明.md)。重新打包用
+[`docs/启动方式文件说明.md`](docs/启动方式文件说明.md)；冷启动若卡在「正在加载 DOL」反复循环，见 [`docs/启动循环排查.md`](docs/启动循环排查.md)。重新打包用
 `python tools/build_boot_variants.py`（26 项自检，纯 Python，无需 Wii 工具链）。
 
 ### 2. 安装游戏内复位
@@ -339,7 +339,7 @@ tools/SwissBackdrop/  内置的背景图制作工具（源码 + SwissBackdrop.ex
 tools/iso/   上游 eltorito-*.hdr（生成可引导 ISO 用）
 tools/boot/  各启动方式的引导资产与来源说明
 docs/        IGR 原理、各启动方式说明、汉化实现、游戏名中文化、译名表、
-             实机截图、RELEASE_POLICY.md（发布规则）
+             启动循环排查、实机截图、RELEASE_POLICY.md（发布规则）
 ```
 
 ## 附：版本号说明（0.7 基线 / 2154 历史）
