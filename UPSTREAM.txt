@@ -1,6 +1,7 @@
 upstream : https://github.com/emukidid/swiss-gc
-baseline : commit 62a8b9a2 (2026-11-05), revision 2154
+baseline : tag v0.7.0 = commit 92e63a8f (2026-11-19), revision 2174
            revision = `git rev-list HEAD | wc -l`（提交总数，非 SVN 号）
-official : 最新发布 tag v0.6r2119 = commit 163f8b1d (2026-09-24)
-           baseline 比该发布新 35 个提交
-modified : 2026-11-08
+           GIT_VERSION/GIT_COMMIT/GIT_REVISION 固定为上游 0.7 的值
+official : 上一发布 tag v0.6r2119 = commit 163f8b1d (2026-09-24)
+           v0.7 之前的汉化基线 v2154 = commit 62a8b9a2 (2026-11-05)
+modified : 2026-12-20 (v0.7-zh-r1: 同步上游 0.7 + 保留汉化 + 署名框)

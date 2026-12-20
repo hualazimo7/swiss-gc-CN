@@ -1,5 +1,17 @@
 # 更新记录
 
+## 2026-12-20 — 同步上游 0.7（发布为 `v0.7-zh-r1`）
+
+- 上游从 master `62a8b9a2`（revision 2154）推进到 **v0.7.0 / commit `92e63a8f`**（2026-11-19，revision 2174）；以 0.7 源码为新基线，把 r10 的全部汉化三方合并过来
+- 保留 r10 的字库（Noto Sans SC 4bpp 灰度、8972 字、中英数同源）、全部 TSV 翻译与设置页汉化；补齐 0.7 新增的**系统日期 / 系统时间 / 时区**设置项翻译（输入框标题、提示行、数字键盘全中文）
+- 处理 6 处三方合并冲突：设置页重排、版本信息改为动态宏等，均保留 0.7 新逻辑与 r10 中文
+- 构建兼容：`reallocarr()` shim（NetBSD 风格，正确签名 `void *`）、`AR_GetExpansionSize()` / `__SYS_AdjustPosixTime()` libogc2 shim、`ppc-libuchardet` 依赖修正、littlefs 子模块补齐
+- 主界面左侧设备信息框下新增第三个署名框，内容 `@花剌子模7`（单行、0.75f、居中）；按 `DrawTransparentBox` 外扩规则把三个框的可见间距统一为 5px
+- 版本信息固定为上游 0.7（`GIT_VERSION=0.7` / `GIT_COMMIT=92e63a8f` / `GIT_REVISION=2174`）；本地汉化提交短号附在 DOL 尾部供启动器区分
+- 验证：apploader 11/11、ISO 19/19 ×4、变体 26/26、只读复核 24/24、`sha256sum -c` 19/19；实机 `/screen.bin`（YUY2）抓图确认中文署名与日期/时间设置显示正常
+- 已写入实机 SD 卡（`swiss_r2119.dol`/`IPL.dol`/`AUTOEXEC.DOL`/`boot.dol`/`swiss.dol`/`swiss/patches/apploader.img`，回读 SHA-256 全通过）
+- 按不可变规则另发 `v0.7-zh-r1`（Latest），r1~r10 与 `v2154-zh` 全部原样保留；升级时 `IPL.dol` 与 `apploader.img` 必须同时替换，0.7 与 2154 系列文件不能混用
+
 ## 2026-11-12 — 字体重做：矢量字体灰度反锯齿（发布为 `v2154-zh-r10`）
 
 - 反馈：中文、英文、阿拉伯数字三种字形的观感都差。放大参考截图后确认，官方那套的档次

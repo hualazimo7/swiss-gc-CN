@@ -1,1 +1,1 @@
-4426995cfa1a22071913150fd7db3e2adcf0aec246d1f3cc7d32da41add3eed9  swiss/patches/apploader.img
+00c69f3efe23248c5b1603d8a43e49520276cc7f04040c46424b9ed9523484c9  swiss/patches/apploader.img

@@ -11,7 +11,7 @@
 > ⚠️ **禁止商业使用 / NON-COMMERCIAL USE ONLY**：本仓库的原创内容仅限非商业用途，禁止出售、预装到售卖的硬件/存储卡、付费代刷、广告变现等。详见 [LICENSE](LICENSE) 与 [NOTICE.md](NOTICE.md)。
 > 上游 Swiss / GNU Unifont 的 GPL-2.0 材料不受此限制（见 [LICENSE-GPL-2.0.txt](LICENSE-GPL-2.0.txt)）。
 
-[Swiss](https://github.com/emukidid/swiss-gc) 是 GameCube 的全能自制程序加载器。本仓库收录基于上游 **master commit `62a8b9a2`**（2026-11-05，界面显示的 revision 为 **2154**）的**简体中文构建**，以及与之**严格配套**的游戏内复位（IGR / Apploader）文件。
+[Swiss](https://github.com/emukidid/swiss-gc) 是 GameCube 的全能自制程序加载器。本仓库收录基于上游 **v0.7**（commit `92e63a8f`，2026-11-19，界面显示的 revision 为 **2174**）的**简体中文构建**，以及与之**严格配套**的游戏内复位（IGR / Apploader）文件。旧版基于 master `62a8b9a2` / revision 2154 的构建仍可从下方对应 Release 下载回滚。
 
 > 这两个东西必须成对使用：`apploader.img` 内嵌了本次编译的汉化 Swiss 本体，换固件不换它（或反过来）都会导致复位后黑屏、反复重启或回到英文原版。
 
@@ -44,7 +44,8 @@
 
 | 版本 | 日期 | 固件 SHA-256 前 8 位 | 主要变化 |
 |---|---|---|---|
-| [**v2154-zh-r10（Latest）**](https://github.com/hualazimo7/swiss-gc-CN/releases/tag/v2154-zh-r10) | 2026-11-12 | `45c79728` | 字体重做：矢量字体灰度反锯齿，中文/英文/数字同源（**当前推荐**；固件重编，全部启动方式文件同步更新） |
+| [**v0.7-zh-r1（Latest）**](https://github.com/hualazimo7/swiss-gc-CN/releases/tag/v0.7-zh-r1) | 2026-12-20 | `cdbfc51b` | 同步上游 0.7（commit `92e63a8f` / revision 2174）：保留 0.6 汉化并补译新增的系统日期/时间/时区设置，主界面左侧新增署名框 `@花剌子模7`；固件重编，全部启动方式文件同步更新（**当前推荐**） |
+| [v2154-zh-r10](https://github.com/hualazimo7/swiss-gc-CN/releases/tag/v2154-zh-r10) | 2026-11-12 | `45c79728` | 字体重做：矢量字体灰度反锯齿，中文/英文/数字同源（固件重编，全部启动方式文件同步更新） |
 | [v2154-zh-r9](https://github.com/hualazimo7/swiss-gc-CN/releases/tag/v2154-zh-r9) | 2026-11-11 | `1106948d` | 中文串里的数字改成与汉字同高的满格点阵 |
 | [v2154-zh-r8](https://github.com/hualazimo7/swiss-gc-CN/releases/tag/v2154-zh-r8) | 2026-11-10 | `26d133f3` | 字库扩到 8887 字，补齐 Big5 常用繁体/日文汉字 |
 | [v2154-zh-r7](https://github.com/hualazimo7/swiss-gc-CN/releases/tag/v2154-zh-r7) | 2026-11-10 | `1ec622cb` | 补齐 ActionReplay / FlippyDrive / WiikeyFusion / Wii / WODE / 记忆卡六种启动方式（固件未变） |
@@ -135,17 +136,17 @@ SD:\swiss\patches\apploader.img
 
 | 文件 | 大小 | SHA-256（前 16 位） |
 |---|---:|---|
-| `firmware/swiss.dol` | 1,659,648 B | `45c79728df0b0a02` |
-| `firmware/swiss-wiiload.dol` | 4,304,000 B | `1402216e9696045a` |
-| `igr/apploader.img` | 1,659,424 B | `4426995cfa1a2207` |
-| `gcloader/boot.iso` | 1,746,944 B | `79c59d2c4da6de8c` |
-| `ActionReplay/SDLOADER.BIN` | 1,659,392 B | `8bd20ba91f11371d` |
-| `WiikeyFusion/swiss-zh.fzn` | 1,900,544 B | `2199c645a682c498` |
-| `Wii/EXTRACT_TO_ROOT.zip` | 2,138,123 B | `debb6bb45e6fc793` |
+| `firmware/swiss.dol` | 1,658,496 B | `cdbfc51b7573c1b7` |
+| `firmware/swiss-wiiload.dol` | 4,301,984 B | `f94be549073bf43e` |
+| `igr/apploader.img` | 1,658,272 B | `00c69f3efe23248c` |
+| `gcloader/boot.iso` | 1,746,944 B | `1bbfbe1e0c17db15` |
+| `ActionReplay/SDLOADER.BIN` | 1,658,240 B | `39e09b064cc6d7ff` |
+| `WiikeyFusion/swiss-zh.fzn` | 1,900,544 B | `498e6cf54c76112d` |
+| `Wii/EXTRACT_TO_ROOT.zip` | 2,141,954 B | `e4670c78b38e5caf` |
 
 全部 19 项二进制产物的完整校验值见 `SHA256SUMS.txt`。
 
-`apploader.img` 的版本标记为 `*swiss_r2154.dol`，与 SD 卡根目录的 `IPL.dol` 内嵌同一份 `executable.xz`。
+`apploader.img` 的版本标记为 `*swiss_r8.dol`，与 SD 卡根目录的 `IPL.dol` 内嵌同一份 `executable.xz`。
 
 ## 为什么不能用官方 release 的 apploader.img
 
@@ -339,25 +340,24 @@ docs/        IGR 原理、各启动方式说明、汉化实现、游戏名中文
              实机截图、RELEASE_POLICY.md（发布规则）
 ```
 
-## 附：为什么版本号是 2154，官方却是 2119
+## 附：版本号说明（0.7 基线 / 2154 历史）
 
-Swiss 的 `revision` **不是 SVN 号**，而是 `git rev-list HEAD | wc -l`，即**当前 commit 的提交总数**。数字来自构建脚本本身：
+上游 Swiss 的界面同时显示三个版本字段：`GIT_VERSION`（取自 `git describe --tags`，形如 `0.7`）、`GIT_COMMIT`（commit 短号）和 `revision`（`git rev-list HEAD | wc -l`，即当前 commit 的提交总数，**不是 SVN 号**）。数字来自构建脚本本身：
 
 - `cube/swiss/Makefile`：`-D'GIT_REVISION="$(shell git rev-list HEAD | wc -l)"'`
 - 顶层 `Makefile`：`SVN_REVISION = swiss_r$(REVISION)`（变量名里的 `SVN_` 是历史遗留）
 
 对照表：
 
-| 版本 | commit | 日期 | `git rev-list` 计数 |
-|---|---|---|---:|
-| 官方最新发布 **v0.6r2119** | `163f8b1d` | 2026-09-24 | 2119（tag 名里的数字就等于当时的计数） |
-| **本构建的基线** | **`62a8b9a2`** | **2026-11-05** | **2154** |
+| 版本 | commit | 日期 | `GIT_VERSION` | `git rev-list` 计数 |
+|---|---|---|---:|---:|
+| 官方旧发布 **v0.6r2119** | `163f8b1d` | 2026-09-24 | 0.6 | 2119（tag 名里的数字就等于当时的计数） |
+| 旧汉化基线 | `62a8b9a2` | 2026-11-05 | 0.6 | 2154 |
+| **当前构建基线（v0.7-zh-r1）** | **`92e63a8f`** | **2026-11-19** | **0.7** | **2174** |
 
-也就是说：**2119 是官方最后一个打过 tag 的发布版，2154 是它之后第 35 个提交的 master 快照**。两者不是同一类东西——一个是发布号，一个是提交计数；本构建比官方发布**新 35 个提交**，功能上只多不少。
+**本构建（v0.7-zh-r1）基于上游 0.7**：界面顶部显示 `0.7` / commit `92e63a8f` / revision `2174`。为保持与上游版本信息一致，本工程把 `GIT_VERSION` / `GIT_COMMIT` / `GIT_REVISION` 固定为上游 0.7 的值；本地汉化提交的短号（如 `9b8edcf`）附在 DOL 尾部供启动器区分版本，不影响界面显示。
 
-上游在 2026-11-08 的提交 `Get Swiss version from last Git tag.` 里给界面加了取自 `git describe --tags` 的 `GIT_VERSION`（形如 `0.6`），但 `revision` 仍然用提交计数，所以这个差异会长期存在。
-
-⚠️ **自己从源码构建时，这个数字会变**：它取决于你本地仓库的提交数。如果你 `git fetch` 到了更新的上游提交，或者在自己的 fork 上又提交了汉化改动，编出来的 `revision` 就不再是 2154——这时 `apploader.img` 的版本标记（`*swiss_r<数字>.dol`）也会跟着变，属于正常现象，只要**固件与 `apploader.img` 出自同一次构建**即可。
+⚠️ **自己从源码构建时，这些数字会变**：它们取决于你本地仓库的 tag 与提交数。在自己的 fork 上提交汉化改动后，`revision` 与 `apploader.img` 的版本标记（`*swiss_r<数字>.dol`）都会跟着变，属于正常现象，只要**固件与 `apploader.img` 出自同一次构建**即可。旧版 `*swiss_r2154.dol` 标记见历史 Release。
 
 ## 许可与致谢
 
