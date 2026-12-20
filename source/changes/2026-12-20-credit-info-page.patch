@@ -1,0 +1,32 @@
+diff --git a/cube/swiss/source/gui/info.c b/cube/swiss/source/gui/info.c
+index 94d1975..c42fa32 100644
+--- a/cube/swiss/source/gui/info.c
++++ b/cube/swiss/source/gui/info.c
+@@ -318,6 +318,7 @@ uiDrawObj_t * info_draw_page(int page_num) {
+ 		sprintf(topStr, "提交 %s；修订 %i", GIT_COMMIT, GIT_REVISION);
+ 		DrawAddChild(container, DrawStyledLabel(640/2, 165, topStr, 0.75f, ALIGN_CENTER, defaultColor));
+ 		DrawAddChild(container, DrawStyledLabel(640/2, 190, "构建于 " _V_STRING, 0.64f, ALIGN_CENTER, defaultColor));
++		DrawAddChild(container, DrawStyledLabel(640/2, 215, "花剌子模7汉化", 0.75f, ALIGN_CENTER, defaultColor));
+ 		DrawAddChild(container, DrawStyledLabel(640/2, 240, "源码 / 更新 / 反馈", 0.75f, ALIGN_CENTER, defaultColor));
+ 		DrawAddChild(container, DrawStyledLabel(640/2, 264, "github.com/emukidid/swiss-gc", 0.64f, ALIGN_CENTER, defaultColor));
+ 		DrawAddChild(container, DrawStyledLabel(640/2, 310, "网站 / 支持", 0.75f, ALIGN_CENTER, defaultColor));
+diff --git a/cube/swiss/source/swiss.c b/cube/swiss/source/swiss.c
+index c49dc52..49c77d3 100644
+--- a/cube/swiss/source/swiss.c
++++ b/cube/swiss/source/swiss.c
+@@ -216,15 +216,6 @@ void drawCurrentDevice(uiDrawObj_t *containerPanel) {
+ 		DrawAddChild(containerPanel, devUsedSizeLabel);
+ 	}
+ 
+-	// Translation credit box (below the device info box)
+-	// DrawTransparentBox expands tall boxes by 10px on every side. The device
+-	// boxes above are also expanded by 10px, so a 25px coordinate gap leaves
+-	// a 5px visible gap between their rendered borders.
+-	int creditTop = (info == NULL ? 260 : 330) + 25;
+-	uiDrawObj_t *idBox = DrawTransparentBox(30, creditTop, 135, creditTop + 56);	// Translation credit box
+-	DrawAddChild(containerPanel, idBox);
+-	uiDrawObj_t *creditLabel = DrawStyledLabel(83, creditTop + 28, "@花剌子模7", 0.75f, ALIGN_CENTER, defaultColor);
+-	DrawAddChild(containerPanel, creditLabel);
+ }
+ 
+ void select_recent_entry() {
